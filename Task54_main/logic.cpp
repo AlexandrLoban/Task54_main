@@ -1,7 +1,9 @@
 #include "logic.h"
 
+// O(1)
 void get_snake(int* a, int* b, int* c) {
-	*a = 11;
-	*b = 22;
-	*c = 33;
+    *a = *a + *b + *c;
+    *b = *a - (*b + *c);
+    *c = *a - (*b + *c);
+    *a = *a - (*b + *c);
 }

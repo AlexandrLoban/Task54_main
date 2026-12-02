@@ -2,7 +2,9 @@
 
 
 int main() {
-	int a, b, c;
+	int a = 11;
+	int b = 22;
+	int c = 33;
 
 	get_snake(&a, &b, &c);
 
